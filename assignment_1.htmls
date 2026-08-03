@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | Page</title>
+</head>
+<body>
+
+    <h1>My Profile</h1>
+    <h2>Name: Muti Ur Rahman</h2>
+    <h3>Learning Full Stack Web & App Dev.</h3>
+        <p>My name is Muti Ur Rahman. I am learning Full stack web & app dev. This page is created only using by HTML.</p>
+
+        <!-- My Skills -->
+    <h2>Skills</h2>
+    <!-- Unordered List -->
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JawaScript</li>
+        <li>SupsBase</li>
+    </ul>
+
+        <!-- My Daily Routine -->
+    <h2>Daily Routine</h2>
+        <!-- Ordered List -->
+    <ol>
+        <li>Breakefast</li>
+        <li>Go to University</li>
+        <li>Coding</li>
+        <li>Learning Full Stack web & app Dev</li>
+    </ol>
+
+        <!-- My Profie Image -->
+    <h2>Profile Image</h2>
+    <img src="/images/my_image.png" alt="My Profile Image" width="400" height="200">
+
+        <!-- Introduction VIdeo -->
+    <h2>Introduction Video</h2>
+    <video width="400" height="200" controls>
+        <source src="/videos/my_video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <h2>Educational Details</h2>
+    <table border="2">
+        <tr>
+            <th>Degree</th>
+            <th>Institute</th>
+            <th>Year</th>
+        </tr>
+        <tr>
+            <td>Bs Software Engineering</td>
+            <td>UCP</td>
+            <td>Expected to Start: 2026 (Sep)</td>
+        </tr>
+    </table>
+
+</body>
+</html>
